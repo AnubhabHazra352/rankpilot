@@ -1,0 +1,29 @@
+# Dependencies
+**/node_modules/
+**/dist/
+**/dist-ssr/
+
+# Environment files
+.env
+.env.*
+*.local
+
+# Logs
+**/*.log
+**/logs/
+
+# Editor directories and files
+.vscode/
+.idea/
+.DS_Store
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+# Lockfiles
+**/package-lock.json
+.env
+package-lock.json
+
