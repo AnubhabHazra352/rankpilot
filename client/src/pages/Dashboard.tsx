@@ -3,7 +3,6 @@ import { Link, useNavigate } from "react-router-dom";
 import { SearchIcon, ArrowRightIcon, BarChart3Icon, GlobeIcon, TrendingUpIcon } from "lucide-react";
 import AnalysesCard from "../components/AnalysesCard";
 import { useApp } from "../context/AppContext";
-import { dummyAnalysisData } from "../assets/assets";
 
 interface AnalysisSummary {
     _id: string;
@@ -32,11 +31,9 @@ export default function Dashboard() {
             const res = await api.get('/api/analysis/list?limit=10');
             if (res.data.success && res.data.analyses && res.data.analyses.length > 0) {
                 setAnalyses(res.data.analyses);
-            } else {
-                setAnalyses(dummyAnalysisData as any);
             }
         } catch {
-            setAnalyses(dummyAnalysisData as any);
+            
         } finally {
             setLoading(false);
         }
