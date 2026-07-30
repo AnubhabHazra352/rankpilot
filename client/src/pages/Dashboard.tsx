@@ -32,11 +32,10 @@ export default function Dashboard() {
             if (res.data.success && res.data.analyses && res.data.analyses.length > 0) {
                 setAnalyses(res.data.analyses);
             }
-        } catch {
-            
-        } finally {
-            setLoading(false);
+        } catch {  
+            //
         }
+            setLoading(false);
     };
 
     const handleAnalyze = (e: React.SubmitEvent) => {
